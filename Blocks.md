@@ -54,3 +54,21 @@ The mob filter is a block that allows certain mobs to move and pathfind through 
 
 ## Item Grate
 The item grate is a simple block that allows items to fall through it. Other mobs, even really small ones will not be able to fall through. Powering the grate with redstone will disable it and prevent anything from falling through. 
+
+## Ender Hopper
+An upgraded version of the hopper that can teleport nearby items into a connected inventory. The squares on the top will glow purple when connected to a valid inventory. Has a radius of 9x9x9 centered on the hopper. You can sneak + right click to display the collection border.
+
+## Redstone Randomizer
+Will randomly toggle it's redstone state. Providing a random powered output from one of it's faces. This block can be oriented in all 6 directions. The side with the face is where the power will come out.
+
+## Shielded Redstone Block
+Emits a redstone signal from only one of it's faces. Can be rotated in all six directions. Can also be moved by pistons.
+
+## Dark Glass
+Acts like a normal glass block allowing you to see through it. It does not let light through, allowing it to be used around light sensitive blocks like mob spawners. 
+
+## Anchor Plate
+Traps mobs that stand on it. Forces them to look in the direction the block is facing. This block can be disabled with a redstone signal. This block can be rotated by sneak + right click. This block can be waterlogged. Mobs can spawn on this block. This block can be waterlogged.
+
+## Soul Glass
+A variant of glass that emits a redstone signal when it comes in contact with lava.
